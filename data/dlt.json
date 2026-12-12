@@ -1,5 +1,20 @@
 [
   {
+    "issueNumber": "26142",
+    "frontBalls": [
+      13,
+      23,
+      28,
+      31,
+      35
+    ],
+    "backBalls": [
+      3,
+      9
+    ],
+    "drawDate": "2026-12-12"
+  },
+  {
     "issueNumber": "26141",
     "frontBalls": [
       1,
