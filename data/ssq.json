@@ -1,5 +1,18 @@
 [
   {
+    "issueNumber": "26148",
+    "redBalls": [
+      4,
+      13,
+      19,
+      22,
+      23,
+      29
+    ],
+    "blueBall": 13,
+    "drawDate": "2026-12-24"
+  },
+  {
     "issueNumber": "26147",
     "redBalls": [
       9,
